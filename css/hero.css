@@ -14,7 +14,7 @@
       rgba(75, 40, 18, 0.4) 70%,
       rgba(75, 40, 18, 0.1) 100%
     ),
-    url("../img/casa.jpeg");
+    url("../img/casa.webp");
   background-size: cover;
   background-position: center right;
   background-repeat: no-repeat;

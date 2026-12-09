@@ -42,7 +42,7 @@ O site foi criado para apresentar a empresa, seus principais serviços e seus ca
 │   ├── contact.css
 │   ├── footer.css
 │   └── responsive.css       # Ajustes para tablet e celular
-├── img/                     # Imagens utilizadas no site (WebP, JPEG e PNG)
+├── img/                     # Imagens utilizadas no site (WebP e PNG)
 ├── js/                      # Scripts e carregamento das seções
 │   ├── section-loader.js    # Carrega as seções HTML na página
 │   └── main.js              # Menu mobile e ano do rodapé
