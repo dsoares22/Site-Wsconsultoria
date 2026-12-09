@@ -34,11 +34,27 @@ O site foi criado para apresentar a empresa, seus principais serviços e seus ca
 ## 📁 Estrutura do projeto
 
 ```text
-├── css/                 # Estilos da página
-├── img/                 # Imagens utilizadas no site
-├── js/                  # Scripts e carregamento das seções
-├── sections/            # Seções HTML organizadas separadamente
-└── index.html           # Página principal
+├── css/                     # Estilos da página, separados por seção
+│   ├── base.css             # Variáveis, reset e estilos globais
+│   ├── header.css
+│   ├── hero.css
+│   ├── content-sections.css # Sobre e Serviços
+│   ├── contact.css
+│   ├── footer.css
+│   └── responsive.css       # Ajustes para tablet e celular
+├── img/                     # Imagens utilizadas no site (WebP, JPEG e PNG)
+├── js/                      # Scripts e carregamento das seções
+│   ├── section-loader.js    # Carrega as seções HTML na página
+│   └── main.js              # Menu mobile e ano do rodapé
+├── sections/                # Seções HTML organizadas separadamente
+│   ├── header.html
+│   ├── hero.html
+│   ├── sobre.html
+│   ├── servicos.html
+│   ├── contato.html
+│   └── footer.html
+├── index.html               # Página principal
+└── README.md
 ```
 
 ## 🚀 Hospedagem
